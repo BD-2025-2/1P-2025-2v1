@@ -1,5 +1,8 @@
-# Examen de Recuperación - Base de Datos - Tercer Nivel
+# Examen de Primer Parcial - Base de Datos - Tercer Nivel B
+
 **Sistema de Gestión de Consultas Médicas**
+
+## 📋 Descripción del Proyecto
 
 Este examen consiste en aplicar ingeniería inversa a partir de una interfaz web de registro de pacientes, doctores, reservas y un conjunto de dashboards gerenciales. El objetivo es que diseñes y construyas una base de datos que respalde completamente la lógica visual del sistema, aplicando modelado relacional, scripts SQL (DDL y DML) y consultas avanzadas para reportes.
 
