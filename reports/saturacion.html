@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Saturación por Especialidad</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<h2>Saturación por Especialidad y Franja Horaria (minutos)</h2>
+<canvas id="grafico"></canvas>
+
+<script>
+new Chart(document.getElementById('grafico'), {
+  type: 'bar',
+  data: {
+    labels: ['Cardiología', 'Pediatría', 'Odontología', 'Neurología'],
+    datasets: [
+      {
+        label: 'Mañana',
+        data: [320, 260, 140, 280],
+        backgroundColor: '#3b82f6'
+      },
+      {
+        label: 'Tarde',
+        data: [400, 300, 200, 330],
+        backgroundColor: '#10b981'
+      },
+      {
+        label: 'Noche',
+        data: [150, 120, 60, 140],
+        backgroundColor: '#f59e0b'
+      }
+    ]
+  },
+  options: {
+    responsive: true,
+    scales: {
+      y: { beginAtZero: true }
+    }
+  }
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,344 @@
+/* ---- RESET ---- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+html, body {
+  height: 100%;
+  overflow-x: hidden;
+}
+
+/* Layout general para index.html */
+.layout-body {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.layout {
+  display: flex;
+  min-height: 100vh;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
+  color: #e5e7eb;
+  padding: 20px 16px;
+  box-shadow: 4px 0 20px rgba(0, 0, 0, 0.3);
+  overflow-y: auto;
+}
+
+.sidebar-title {
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 6px;
+  background: linear-gradient(135deg, #60a5fa, #a78bfa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.sidebar-subtitle {
+  font-size: 13px;
+  color: #94a3b8;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  margin-bottom: 6px;
+}
+
+.sidebar a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 14px;
+  display: block;
+  padding: 10px 12px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.sidebar a:hover {
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  color: #ffffff;
+  transform: translateX(5px);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4);
+}
+
+.sidebar-section {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #64748b;
+  margin-top: 24px;
+  margin-bottom: 10px;
+  font-weight: 700;
+  padding-left: 14px;
+}
+
+.main-content {
+  flex: 1;
+  padding: 0;
+  background: #f8fafc;
+  overflow: auto;
+}
+
+.iframe-modulo {
+  border: none;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* ---- ESTILO GENERAL PARA LOS MÓDULOS (formularios, tablas, gráficos) ---- */
+body {
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+  min-height: 100vh;
+  padding: 20px;
+  color: #0f172a;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---- TITULOS ---- */
+h2 {
+  margin-bottom: 16px;
+  font-size: 24px;
+  font-weight: 800;
+  color: #1e293b;
+  position: relative;
+  padding-bottom: 8px;
+}
+
+h2::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+  border-radius: 2px;
+}
+
+/* ---- FORMULARIO ---- */
+.formulario {
+  background: white;
+  padding: 20px 24px;
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  border-radius: 12px;
+  display: grid;
+  gap: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e2e8f0;
+}
+
+.formulario label {
+  font-weight: 600;
+  color: #334155;
+  font-size: 13px;
+  margin-bottom: -8px;
+  display: block;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+  padding: 10px 12px;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 14px;
+  background: #f8fafc;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.formulario input:focus,
+.formulario select:focus,
+.formulario textarea:focus {
+  border-color: #3b82f6;
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1);
+  background: white;
+}
+
+.formulario input:hover,
+.formulario select:hover,
+.formulario textarea:hover {
+  border-color: #94a3b8;
+}
+
+button {
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  padding: 10px 24px;
+  border-radius: 8px;
+  border: none;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(59, 130, 246, 0.4);
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+/* ---- TABLA ---- */
+.tabla {
+  width: 100%;
+  max-width: 1200px;
+  margin: 20px auto 0;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e2e8f0;
+}
+
+.tabla th {
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  color: white;
+  padding: 12px 14px;
+  font-weight: 700;
+  text-align: left;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.tabla td {
+  padding: 10px 14px;
+  border-bottom: 1px solid #e2e8f0;
+  color: #334155;
+  font-size: 14px;
+}
+
+.tabla tr:last-child td {
+  border-bottom: none;
+}
+
+.tabla tbody tr {
+  transition: all 0.2s ease;
+}
+
+.tabla tbody tr:hover {
+  background: #f0f9ff;
+  transform: scale(1.01);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.tabla tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+.tabla tbody tr:nth-child(even):hover {
+  background: #f0f9ff;
+}
+
+/* ---- GRÁFICOS ---- */
+canvas {
+  width: 100% !important;
+  max-width: 900px !important;
+  height: auto !important;
+  max-height: 450px !important;
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  margin: 0 auto;
+  display: block;
+  border: 1px solid #e2e8f0;
+}
+
+/* ---- CONTENEDOR PARA CENTRAR GRÁFICOS ---- */
+body > canvas {
+  margin-top: 10px;
+}
+
+/* ---- RESPONSIVE ---- */
+@media (max-width: 768px) {
+  body {
+    padding: 20px;
+  }
+  
+  .formulario {
+    padding: 24px;
+  }
+  
+  h2 {
+    font-size: 24px;
+  }
+  
+  .tabla {
+    font-size: 14px;
+  }
+  
+  .tabla th,
+  .tabla td {
+    padding: 12px 8px;
+  }
+  
+  canvas {
+    padding: 20px;
+  }
+}
+
+/* ---- ANIMACIONES ---- */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.formulario,
+.tabla,
+canvas {
+  animation: fadeIn 0.6s ease-out;
+}
+
+/* ---- SCROLLBAR PERSONALIZADO ---- */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+}

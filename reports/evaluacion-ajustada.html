@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Evaluación Ajustada</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<h2>Evaluación Ajustada por Especialidad (Promedio Ponderado)</h2>
+<canvas id="grafico"></canvas>
+
+<script>
+new Chart(document.getElementById('grafico'), {
+  type: 'radar',
+  data: {
+    labels: ['Dr. Pérez', 'Dra. Molina', 'Dr. Ruiz', 'Dra. Silva'],
+    datasets: [{
+      label: 'Promedio Ajustado',
+      data: [4.8, 4.5, 4.1, 3.9],
+      backgroundColor: 'rgba(59,130,246,0.4)',
+      borderColor: '#3b82f6'
+    }]
+  },
+  options: {
+    responsive: true,
+    scales: {
+      r: {
+        beginAtZero: true,
+        max: 5
+      }
+    }
+  }
+});
+</script>
+
+</body>
+</html>

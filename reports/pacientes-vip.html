@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Pacientes VIP</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<h2>Pacientes con Mayor Uso (Últimos 120 días)</h2>
+<canvas id="grafico"></canvas>
+
+<script>
+new Chart(document.getElementById('grafico'), {
+  type: 'bar',
+  data: {
+    labels: ['Juan Cedeño', 'María López', 'Carlos Vera'],
+    datasets: [{
+      label: 'Total de Reservas',
+      data: [9, 7, 6],
+      backgroundColor: '#3b82f6'
+    }]
+  },
+  options: {
+    responsive: true,
+    scales: { y: { beginAtZero: true } }
+  }
+});
+</script>
+
+</body>
+</html>

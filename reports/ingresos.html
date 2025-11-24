@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ingresos por Doctor</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<h2>Ingresos Estimados por Doctor (Último Trimestre)</h2>
+<canvas id="grafico"></canvas>
+
+<script>
+new Chart(document.getElementById('grafico'), {
+  type: 'bar',
+  data: {
+    labels: ['Dr. Pérez', 'Dra. Molina', 'Dr. Suárez', 'Dra. Reyes'],
+    datasets: [{
+      label: 'Ingresos (USD)',
+      data: [4200, 3800, 3000, 2100],
+      backgroundColor: [
+        '#3b82f6',
+        '#10b981',
+        '#f59e0b',
+        '#ef4444'
+      ]
+    }]
+  },
+  options: {
+    responsive: true,
+    scales: { y: { beginAtZero: true } }
+  }
+});
+</script>
+
+</body>
+</html>

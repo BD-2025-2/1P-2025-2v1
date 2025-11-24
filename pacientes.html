@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Pacientes</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+
+<body>
+
+<h2>Registro de Paciente</h2>
+
+<form class="formulario">
+  <label>Cédula:</label>
+  <input type="text" placeholder="Ej: 1304567891">
+
+  <label>Nombres:</label>
+  <input type="text">
+
+  <label>Apellidos:</label>
+  <input type="text">
+
+  <label>Fecha de nacimiento:</label>
+  <input type="date">
+
+  <label>Teléfono:</label>
+  <input type="tel">
+
+  <label>Correo:</label>
+  <input type="email">
+
+  <label>Estado:</label>
+  <select>
+    <option>Activo</option>
+    <option>Inactivo</option>
+  </select>
+
+  <button>Guardar</button>
+</form>
+
+<h2 style="margin-top:40px;">Listado de Pacientes</h2>
+
+<table class="tabla">
+  <tr>
+    <th>Cédula</th>
+    <th>Nombre</th>
+    <th>Teléfono</th>
+    <th>Correo</th>
+    <th>Consultas</th>
+    <th>Estado</th>
+  </tr>
+  <tr>
+    <td>1304567891</td>
+    <td>Juan Pérez</td>
+    <td>0991234567</td>
+    <td>jperez@mail.com</td>
+    <td>6</td>
+    <td>Activo</td>
+  </tr>
+</table>
+
+</body>
+</html>

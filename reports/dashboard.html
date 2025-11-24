@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Eficiencia Médica</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<h2>Top Doctores por Eficiencia Mensual (%)</h2>
+<canvas id="grafico"></canvas>
+
+<script>
+const ctx = document.getElementById('grafico');
+
+new Chart(ctx, {
+  type: 'bar',
+  data: {
+    labels: ['Dr. Pérez', 'Dra. Molina', 'Dr. Suárez', 'Dra. Reyes'],
+    datasets: [{
+      label: 'Eficiencia (%)',
+      data: [92, 88, 81, 75],
+      backgroundColor: '#3b82f6'
+    }]
+  },
+  options: {
+    responsive: true,
+    scales: {
+      y: { beginAtZero: true }
+    }
+  }
+});
+</script>
+
+</body>
+</html>
